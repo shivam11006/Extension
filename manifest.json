@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Search Pro",
+  "version": "1.0.0",
+  "description": "Automatically perform Bing searches with human-like typing animation and random delays.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.bing.com/*",
+    "https://bing.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Auto Search Pro"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
